@@ -8,6 +8,13 @@ module.exports = defineConfig([
     ignores: ['dist/*'],
   },
   {
+    settings: {
+      "import/resolver": {
+        typescript:{}
+      },
+    }
+  },
+  {
     rules: {
       'react/display-name': 'off',
     },
